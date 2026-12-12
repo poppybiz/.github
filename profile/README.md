@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://poppybiz.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo-dark.svg">
-      <img src="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo.svg" alt="PoppyBiz" width="300">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo-dark.svg?v=2">
+      <img src="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo.svg?v=2" alt="PoppyBiz" width="300">
     </picture>
   </a>
 </p>
@@ -18,7 +18,7 @@
 
 PoppyBiz replaces the till, the invoice book and the spreadsheet with one modular app that runs in the browser. Choose your business type to start with the tools you use every day, configured for your own currency, taxes and branding anywhere in the world.
 
-| | |
+| Module | What it covers |
 | --- | --- |
 | **Point of sale** | Fast checkout, barcode and weight items, shifts, receipts, kitchen screens and staff PINs |
 | **Quotes & invoices** | Branded documents with share links your customers can view and accept online |
