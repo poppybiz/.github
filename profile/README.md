@@ -7,25 +7,27 @@
   </a>
 </p>
 
-<h3 align="center">The all-in-one back office for small shops.</h3>
+<h3 align="center">Run your business from a workspace that fits.</h3>
 
 <p align="center">
-  Sell, invoice, track stock, reward customers and pay your team — from one screen.<br>
+  Business management software that adapts to how you work — across sales, services, rentals and marketing.<br>
   <a href="https://poppybiz.com"><strong>poppybiz.com</strong></a>
 </p>
 
 ---
 
-PoppyBiz replaces the till, the invoice book and the spreadsheet with one app that runs in the browser. It's built for owner-run shops and growing businesses anywhere in the world, with your own currency, taxes and branding.
+PoppyBiz replaces the till, the invoice book and the spreadsheet with one modular app that runs in the browser. Choose your business type to start with the tools you use every day, configured for your own currency, taxes and branding anywhere in the world.
 
 | | |
 | --- | --- |
-| **Point of sale** | Fast checkout, shifts, receipts and staff PINs at the till |
-| **Quotes & invoices** | Professional documents with share links your customers can open |
-| **Stock & suppliers** | Live stock levels, goods received, stock counts and low-stock alerts |
-| **Customers** | Credit accounts and a built-in loyalty programme |
-| **Expenses & payroll** | Track spending, run payroll and print payslips |
-| **Reports** | Sales, profit and stock at a glance |
-| **Team & roles** | Owners, managers and cashiers each see what they need |
+| **Point of sale** | Fast checkout, barcode and weight items, shifts, receipts, kitchen screens and staff PINs |
+| **Quotes & invoices** | Branded documents with share links your customers can view and accept online |
+| **Online orders & delivery** | Public storefront, order capture, delivery batches, courier tracking and cash on delivery |
+| **Bookings & rentals** | Services, public booking pages, equipment and space hire, rooms and guest folios |
+| **Stock & suppliers** | Live stock levels, batches and expiry, purchase orders, goods received, counts and supplier bills |
+| **Jobs, memberships & production** | Job cards and time tracking, membership passes, bills of materials (BOM) and fleet dispatch |
+| **Customers & marketing** | Credit accounts, loyalty programme, and scheduled SMS & email campaigns |
+| **Expenses, payroll & reports** | Running costs, monthly pay runs with payslips, and live profit, sales and stock reports |
+| **Team & roles** | Owners, managers and staff each see only what they need |
 
 Start free and upgrade as you grow at **[poppybiz.com](https://poppybiz.com)**.
