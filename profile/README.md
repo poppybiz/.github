@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://poppybiz.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo-dark.svg?v=2">
-      <img src="https://github.com/poppybiz/.github/raw/main/profile/poppybiz-logo.svg?v=2" alt="PoppyBiz" width="300">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poppybiz/.github/main/profile/poppybiz-logo-dark.svg?v=2">
+      <img src="https://raw.githubusercontent.com/poppybiz/.github/main/profile/poppybiz-logo.svg?v=2" alt="PoppyBiz" width="300">
     </picture>
   </a>
 </p>
